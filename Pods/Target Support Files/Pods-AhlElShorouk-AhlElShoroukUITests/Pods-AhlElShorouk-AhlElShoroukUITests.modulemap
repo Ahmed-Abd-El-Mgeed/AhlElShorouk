@@ -1,0 +1,6 @@
+framework module Pods_AhlElShorouk_AhlElShoroukUITests {
+  umbrella header "Pods-AhlElShorouk-AhlElShoroukUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}

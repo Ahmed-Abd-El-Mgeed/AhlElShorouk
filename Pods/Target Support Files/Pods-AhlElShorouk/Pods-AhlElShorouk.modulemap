@@ -1,0 +1,6 @@
+framework module Pods_AhlElShorouk {
+  umbrella header "Pods-AhlElShorouk-umbrella.h"
+
+  export *
+  module * { export * }
+}

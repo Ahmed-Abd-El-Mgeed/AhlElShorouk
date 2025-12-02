@@ -1,0 +1,88 @@
+{
+	"info": {
+		"_postman_id": "b6fcb05c-17fa-4a56-9ef2-ed43c1b3ea59",
+		"name": "ahlelshorouk",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Data",
+			"item": [
+				{
+					"name": "Data Cats",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "http://ahlelshorouk.com/api/data/cats/classifieds"
+					},
+					"response": []
+				},
+				{
+					"name": "Data Posts",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "http://ahlelshorouk.com/api/data/posts/dir/45/"
+					},
+					"response": []
+				},
+				{
+					"name": "Data Post",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "http://ahlelshorouk.com/api/data/post/1313/"
+					},
+					"response": []
+				}
+			],
+			"description": "dir,\nclassifieds,\njob"
+		},
+		{
+			"name": "News",
+			"item": [
+				{
+					"name": "News posts",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "http://ahlelshorouk.com/api/news/posts"
+					},
+					"response": []
+				},
+				{
+					"name": "News Post",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "http://ahlelshorouk.com/api/news/post/5983"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Pages",
+			"item": [
+				{
+					"name": "Pages posts",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "http://ahlelshorouk.com/api/page/posts"
+					},
+					"response": []
+				},
+				{
+					"name": "Pages Post",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "http://ahlelshorouk.com/api/page/post/5713"
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
